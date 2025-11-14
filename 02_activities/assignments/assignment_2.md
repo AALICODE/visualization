@@ -10,20 +10,42 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+    Good Data Visualization
+    Case: A line chart showing "The Wealth of U.S. Presidents" over time.
+
+    Reasons:
+
+    I call this a good chart because it is very easy to understand and tells a clear story. It Uses the Right Kind of Chart: It uses a line to show how president's wealth changes over the years. This makes it easy to see whose wealth went up or down.
+
+    It's Fair and Honest: The numbers for wealth are all adjusted for inflation. This means we are comparing every president's money fairly, even if they lived 200 years apart. The chart also starts at zero, so it doesn't make small differences look huge.
+
+    It's Not Cluttered: It uses color smartly. Only a few special presidents are highlighted with color and their names are written right on the chart. You don't have to keep looking at a separate key to figure it out.
+
+    It Tells a Story: The chart has little notes that explain why a president's wealth might have changed, like during a war. This helps you understand the reason behind the numbers.
 
 
+    Bad Data Visualization Example
 
+    Case : “COVID-19 Vaccination Progress by Country (2021)” 
 
+    This chart shows COVID-19 vaccination rates by country, but it’s a bad example because it’s confusing, inaccurate, and hard to read. The chart uses a 3D pie chart, which makes some parts look bigger or smaller than they really are. This breaks a basic rule of good visualization: always show data honestly. Because of the 3D design, viewers can’t easily compare countries or see the real differences in vaccination rates.
+
+    The colors are also poorly chosen. Each country is shown with random bright colors and heavy shadows. This makes it hard to tell which part belongs to which country, especially for people with color blindness. The labels are small or missing, and there’s no clear explanation of what the numbers mean — whether they represent total vaccines given, people vaccinated, or something else. Without this context, the chart can easily mislead people.
+
+    There are also too many decorations — flags, syringes, and gradients — that don’t help explain the data. This is what Edward Tufte calls “chartjunk.” Instead of helping people understand, these decorations distract from the information.
+
+    Finally, the chart doesn’t follow simple visual design rules. Studies by Cleveland and McGill show that people are better at reading straight lines and bars than circles or 3D shapes. The messy design adds unnecessary mental work for the reader.
 
 
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+     Good Visualization Improvement:
+        It's already great. A small improvement would be to make the line for very old presidents (where the data is less certain) look dotted or faded. This would show we are less sure about those exact numbers.
 
-
+     Bad Visualization Improvement:
+        A bar chart would make this information much clearer. It should list countries in order from highest to lowest vaccination rates, use one consistent color tone, and include exact percentages and data sources. Removing 3D effects and decorative icons would make it accurate, readable, and honest.
 
 
 
