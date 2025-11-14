@@ -7,23 +7,46 @@
 - Choose a dataset of interest from the [City of Toronto’s Open Data Portal](https://www.toronto.ca/city-government/data-research-maps/open-data/) or [Ontario’s Open Data Catalogue](https://data.ontario.ca/). 
 - Using Python and one other data visualization software (Excel or free alternative, Tableau Public, any other tool you prefer), create two distinct visualizations from your dataset of choice.  
 - For each visualization, describe and justify: 
+    Toronto Park Amenities Analysis
+
     > What software did you use to create your data visualization?
+    I used Python for visualization 1 and Tableau for visualization 2.
 
     > Who is your intended audience? 
-    
+    visualization 1 - Families with children
+    visualization 2 - Community planners and people looking for specific sports facilities in their area.
+
     > What information or message are you trying to convey with your visualization? 
-    
+     visualization 1 - This map shows which parks have swimming pools and splash pads options
+     visualization 2 - This chart shows which neighborhoods have the most sports facilities and what types are available, highlighting areas that might need more investment.
+
     > What aspects of design did you consider when making your visualization? How did you apply them? With what elements of your plots? 
-    
+     visualization 1 - Used a simple background that doesn't distract from the main information. I added park names as labels so people can easily identify parks
+     visualization 2 - Used a simple bar chart to compare different neighborhoods
+
+
     > How did you ensure that your data visualizations are reproducible? If the tool you used to make your data visualization is not reproducible, how will this impact your data visualization? 
-    
+     visualization 1 - The Python code reads directly from the city's data file.
+     visualization 2 -  Somewhat reproducible. The Excel file can be shared, but if the original data changes, someone would need to manually update the chart.
+
     > How did you ensure that your data visualization is accessible?  
-    
+     visualization 1 - Used both shapes AND colors to distinguish between features. Added text labels that screen readers can read
+     visualization 2 - Used pattern fills in addition to colors for different facility types with different charts and labels
+
     > Who are the individuals and communities who might be impacted by your visualization?  
-    
+     visualization 1 - Families and communities centres.
+     visualization 2 - City planners can identify neighborhoods that need more sports facilities. Residents can see what recreational options are available in their area
+
     > How did you choose which features of your chosen dataset to include or exclude from your visualization? 
-    
+     visualization 1 - I included Park names, locations, and whether they have pools or splash pads. I excluded Other park features like sports fields.
+     visualization 2 - I included neighborhood names and counts of different sports facilities. I excluded specific park addresses and maintenance schedules.
+
     > What ‘underwater labour’ contributed to your final data visualization product?
+     visualization 1 - Cleaned the data to remove parks with missing location information. Separated the pool and splash pad data into different categories
+     visualization 2 - Grouped the data by neighborhood and facility type. Formatted the chart to make it clean and professional-looking
+
+
+
 
 - This assignment is intentionally open-ended - you are free to create static or dynamic data visualizations, maps, or whatever form of data visualization you think best communicates your information to your audience of choice! 
 - Total word count should not exceed **(as a maximum) 1000 words** 
